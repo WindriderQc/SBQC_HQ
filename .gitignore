@@ -1,0 +1,13 @@
+# Root orchestration repo
+.DS_Store
+Thumbs.db
+.env
+node_modules/
+.runtime/
+
+# Local editor state
+.vscode/
+
+# Nested repositories manage their own ignores
+AgentX/
+DataAPI/

@@ -1,0 +1,31 @@
+{
+  "name": "sbqc-hq",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SBQC headquarters workspace for multi-repo orchestration.",
+  "scripts": {
+    "status": "powershell -ExecutionPolicy Bypass -File scripts/repo-status.ps1",
+    "bootstrap:env": "powershell -ExecutionPolicy Bypass -File scripts/bootstrap-env.ps1",
+    "install": "powershell -ExecutionPolicy Bypass -File scripts/install-all.ps1",
+    "doctor": "powershell -ExecutionPolicy Bypass -File scripts/doctor.ps1",
+    "test": "powershell -ExecutionPolicy Bypass -File scripts/test-all.ps1",
+    "dev:up": "npm run pm2:up",
+    "dev:up:nodemon": "powershell -ExecutionPolicy Bypass -File scripts/dev-up.ps1 -Profile dev",
+    "dev:up:start": "powershell -ExecutionPolicy Bypass -File scripts/dev-up.ps1",
+    "dev:down": "npm run pm2:down",
+    "dev:down:local": "powershell -ExecutionPolicy Bypass -File scripts/dev-down.ps1",
+    "dev:status": "npm run pm2:status",
+    "dev:status:local": "powershell -ExecutionPolicy Bypass -File scripts/dev-status.ps1",
+    "dev:restart": "npm run dev:down && npm run dev:up",
+    "dev:restart:nodemon": "npm run dev:down:local && npm run dev:up:nodemon",
+    "pm2:up": "powershell -ExecutionPolicy Bypass -File scripts/pm2-up.ps1",
+    "pm2:down": "powershell -ExecutionPolicy Bypass -File scripts/pm2-down.ps1",
+    "pm2:status": "npx pm2 status"
+  },
+  "devDependencies": {
+    "pm2": "^6.0.13"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

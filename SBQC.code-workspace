@@ -1,0 +1,26 @@
+{
+  "folders": [
+    {
+      "name": "SBQC HQ",
+      "path": "."
+    },
+    {
+      "name": "AgentX",
+      "path": "AgentX"
+    },
+    {
+      "name": "DataAPI",
+      "path": "DataAPI"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/node_modules": true
+    },
+    "search.exclude": {
+      "**/node_modules": true
+    },
+    "postman.settings.dotenv-detection-notification-visibility": false
+  }
+}
